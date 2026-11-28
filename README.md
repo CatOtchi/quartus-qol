@@ -1,7 +1,5 @@
 # Quartus QOL
 
-![CatOtchi forum signature](https://raw.githubusercontent.com/CatOtchi/CatOtchi/main/assets/forum-signature.png)
-
 Quartus's editor lacks the features a modern developer expects. I got tired of compiling just to catch a typo and lining everything up by hand, so I made this.
 
 It adds these to Quartus's own editor:
@@ -98,4 +96,4 @@ This uses undocumented Quartus internals and isn't an official Altera plugin. Th
 
 See the [development notes](docs/DEVELOPMENT.md), [third-party notices](THIRD_PARTY.md) and [MIT licence](LICENSE). Quartus itself isn't included.
 
-
+![CatOtchi forum signature](https://raw.githubusercontent.com/CatOtchi/CatOtchi/main/assets/forum-signature.png)
